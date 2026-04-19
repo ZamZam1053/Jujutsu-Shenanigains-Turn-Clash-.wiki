@@ -1,4 +1,4 @@
-# ## Skill System Overview
+# Skill System Overview
 In Jujutsu Shenanigans: Turn Clash, skills are the primary method of interaction during a 1v1 duel. Each character possesses a unique kit consisting of three active abilities governed by a cooldown (CD) system. Strategic timing is essential, as players must balance immediate damage against saving powerful utility or defensive skills for the enemy's turn.
 
 ## 👊 Basic Strikes
